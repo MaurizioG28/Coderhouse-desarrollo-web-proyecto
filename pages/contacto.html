@@ -45,7 +45,174 @@
         </header>
 
         <main>
-          
+
+            <!-- página de contacto -->
+            <section>
+                <h1>Contactanos</h1>
+
+                <p>
+                    Estamos para escucharte y brindarte el asesoramiento jurídico
+                    que necesitás. Comunicate con nuestro equipo para coordinar
+                    una consulta.
+                </p>
+
+                <figure>
+                    <img
+                        src="../img/contenido-pagina/contacto.jpg"
+                        alt="Interior de las oficinas del estudio jurídico"
+                    >
+                    <figcaption>
+                        Un espacio de atención profesional y personalizada.
+                    </figcaption>
+                </figure>
+            </section>
+
+            <!-- Información de contacto -->
+            <section>
+                <h2>Información de contacto</h2>
+
+                <ul>
+                    <li>
+                        Dirección: Ciudad Autónoma de Buenos Aires, Argentina.
+                    </li>
+
+                    <li>
+                        Teléfono: +54 11 2222-2222
+                    </li>
+
+                    <li>
+                        Correo electrónico:
+                        <a href="mailto:contacto@example.com">
+                            contacto@example.com
+                        </a>
+                    </li>
+
+                    <li>
+                        Horarios de atención: lunes a viernes de 9:00 a 18:00 hs.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Formulario -->
+            <section>
+                <h2>Envianos tu consulta</h2>
+
+                <p>
+                    Completá tus datos para comunicarte con nuestro
+                    equipo de profesionales.
+                </p>
+
+                <form method="post">
+
+                    <div>
+                        <label for="nombre">Nombre:</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ingresá tu nombre"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="apellido">Apellido:</label>
+                        <input
+                            type="text"
+                            id="apellido"
+                            name="apellido"
+                            placeholder="Ingresá tu apellido"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="email">Correo electrónico:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Ingresá tu correo"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="telefono">Teléfono:</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="Ingresá tu teléfono"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="servicio">Tipo de asesoramiento:</label>
+
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>
+                                Seleccioná una especialidad
+                            </option>
+                            <option value="civil">Derecho Civil</option>
+                            <option value="laboral">Derecho Laboral</option>
+                            <option value="familia">Derecho de Familia</option>
+                            <option value="penal">Derecho Penal</option>
+                            <option value="comercial">Derecho Comercial</option>
+                            <option value="sucesorio">Derecho Sucesorio</option>
+                            <option value="otros">Otras consultas</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="mensaje">Mensaje:</label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Contanos brevemente el motivo de tu consulta"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div>
+                        <input
+                            type="checkbox"
+                            id="privacidad"
+                            name="privacidad"
+                            required
+                        >
+                        <label for="privacidad">
+                            Acepto el tratamiento de mis datos para gestionar
+                            mi consulta.
+                        </label>
+                    </div>
+
+                    <button type="submit">Enviar consulta</button>
+                    <button type="reset">Limpiar formulario</button>
+
+                </form>
+            </section>
+
+            <section>
+                <h2>Dónde encontrarnos</h2>
+
+                <p>
+                    Coordiná una consulta presencial con nuestro equipo
+                    de profesionales.
+                </p>
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Buenos+Aires+Argentina&output=embed"
+                    width="600"
+                    height="450"
+                    title="Mapa de ubicación de referencia en Buenos Aires"
+                    loading="lazy"
+                    allowfullscreen
+                ></iframe>
+            </section>
+
         </main>
 
         <footer>
@@ -92,7 +259,7 @@
                             <img
                                 class = "RRSS-img"
                                 src="../img/rrss/logo-whatsapp.png"
-                                alt="Escribenos por Whatsapp"
+                                alt="Escribinos por WhatsApp"
                             >
                         </a>
                     </li>
