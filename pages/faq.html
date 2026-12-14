@@ -1,11 +1,146 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Montenegros & Asociados | FAQ</title>
+    </head>
+    <body>
+
+        <header>
+
+            <a href="../index.html" aria-label="Inicio" title="Inicio">
+                <figure>
+
+                    <img
+                        class = "logo"
+                        src = "../img/contenido-pagina/logo-abogados.png"
+                        alt="Logo de Montenegros & Asociados"
+                        title="Montenegros & Asociados"
+                    >
+
+                </figure>
+            </a>
+
+            <nav>
+                <ul>
+                    <li>
+                        <a class="nav-item"  href="../index.html">Inicio</a>
+                    </li>
+                    <li>
+                        <a class=" nav-item"  href="./nosotros.html">Nosotros</a>
+                    </li>
+                    <li>
+                        <a class=" nav-item"  href="./servicios.html">Servicios</a>
+                    </li>
+                    <li>
+                        <a class=" nav-item" aria-current="page" href="./faq.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a class=" nav-item"  href="./contacto.html">Contacto</a>
+                    </li>
+                    
+                </ul>
+            </nav>
+        </header>
+
+    <main>
+
+        <section>
+            <h1>Preguntas frecuentes</h1>
+
+            <p>
+                Encontrá respuestas a las consultas más habituales sobre
+                nuestros servicios jurídicos, modalidades de atención
+                y procedimientos legales.
+            </p>
+
+            <figure>
+                <img
+                    src="../img/contenido-pagina/faq.jpg"
+                    alt="Abogado brindando asesoramiento jurídico a un cliente"
+                >
+                <figcaption>
+                    Orientación jurídica para tomar decisiones informadas.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>¿Tenés alguna consulta?</h2>
+
+            <p>
+                Nuestro equipo de profesionales está a tu disposición
+                para resolver tus dudas y brindarte el asesoramiento
+                jurídico que necesitás.
+            </p>
+
+            <a href="./contacto.html">Contactanos</a>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Desarrollado por Maurizio Giannantonio</p>
+
+        <p>
+            &copy; <span id="year"></span> Todos los derechos reservados
+        </p>
+        <nav class="footer-nav">
+            <ul class = "rs">
+
+                <li>
+                    <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                        <img class = "RRSS-img"
+                         src="../img/rrss/logo-x.png"
+                          alt="Visitar nuestro perfil de X">
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        <img
+                            class = "RRSS-img"
+                            src="../img/rrss/logo-instagram.png"
+                            alt="Visitar nuestro perfil de Instagram"
+                        >
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                        <img
+                            class = "RRSS-img"
+                            src="../img/rrss/logo-facebook.png"
+                            alt="Visitar nuestro perfil de Facebook"
+                        >
+                    </a>
+                </li>
+                
+                <li>
+                    <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer">
+                        <img
+                            class = "RRSS-img"
+                            src="../img/rrss/logo-whatsapp.png"
+                            alt="Escribinos por WhatsApp"
+                        >
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+
+    </footer>
+
+        <script>
+            const yearElement = document.getElementById("year");
+
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+        </script>
+        
+    </body>
 </html>
