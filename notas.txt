@@ -46,22 +46,7 @@ Tipografías:
 -
 
 -------------------- ENTREGA 02 ------------------
-
-- Bronce oscuro
-#8A5C1E
-Estados hover, detalles y botones secundarios.
--Azul marino
-#142438
-Header, footer, navegación y títulos principales.
--Dorado clásico
-#B89A60
-Botones principales, iconos y elementos decorativos.
--Gris verdoso claro
-#C3CDC5
-Fondos de secciones, tarjetas y formularios.
--Gris carbón
-#333333
-Párrafos y textos generales.
+-formulario a futro cambiarlo  y faq  agregar  preguntas y respuestas.
 -------------------- ENTREGA 03 ------------------
 
 -

@@ -10,11 +10,9 @@
    ================================================== */
 
  
-
-
 :root {
 
-    /* Paleta de colores */
+    /*  colores */
 
     --color-titulos: #142438;
     --color-botones: #B89A60;
@@ -22,7 +20,7 @@
     --color-fondo: #C3CDC5;
     --color-parrafos: #333333;
 
-    /* Familias tipográficas */
+    /* tipográfias */
     --fuente-titulos: "Libre Baskerville", serif; 
     --fuente-titulos-secundarios:"Roboto", sans-serif;
     --fuente-texto: "Open Sans", sans-serif;
