@@ -1,0 +1,177 @@
+/* ==================================================
+   IMPORTS
+   ================================================== */
+
+/**/
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* ==================================================
+   VARIABLES
+   ================================================== */
+
+ 
+
+
+:root {
+
+    /* Paleta de colores */
+
+    --color-titulos: #142438;
+    --color-botones: #B89A60;
+    --color-subtitulos: #8A5C1E;
+    --color-fondo: #C3CDC5;
+    --color-parrafos: #333333;
+
+    /* Familias tipográficas */
+    --fuente-titulos: "Libre Baskerville", serif; 
+    --fuente-titulos-secundarios:"Roboto", sans-serif;
+    --fuente-texto: "Open Sans", sans-serif;
+}
+
+/* 
+============================================
+----------------  GENERALES  -------------------
+============================================
+*/
+main{
+   background-color: aliceblue;
+}
+
+.titulo-principal {
+   font-family: var(--fuente-titulos);
+   color: var(--color-titulos);
+   font-weight: 600;
+   font-size: 4rem;
+}
+
+.titulo-secundario {
+   font-family: var(--fuente-titulos);
+   color: var(--color-titulos);
+   font-weight: 450;
+   font-size: 3rem;
+}
+
+.subtitulo{
+   font-family: var(--fuente-titulos);
+   color:var(--color-subtitulos);
+   font-weight: 400;
+   font-size: 2.5rem;
+}
+
+.parrafo {
+   font-family:  var(--fuente-texto);
+   color: var(--color-parrafos);
+   font-weight: 350;
+   font-size: 2rem;
+}
+a{
+   font-family:var(--fuente-titulos-secundarios);
+   font-weight: 450;
+   font-size: 3rem;
+}
+.nav-link {
+
+   font-family:var(--fuente-titulos-secundarios);
+   text-decoration: none;
+   color: #C3CDC5;
+   font-weight: 450;
+   font-size: 3rem;
+}
+
+
+
+header{
+   background-color: var(--color-titulos);
+}
+
+
+.logo {
+    width: 28vw;
+    height: auto;
+}
+
+header nav ul li {
+   list-style: none;
+   color: var(--color-fondo);
+}
+
+
+footer {
+   background-color: #142438;
+}
+
+.parrafo-footer {
+   font-family: var(--fuente-texto);
+   color: var(--color-fondo);
+}
+
+.footer-nav ul li{
+   text-decoration: none;
+   list-style: none;
+}
+
+
+.RRSS-img {
+    
+    height: 3rem;
+    width: 3rem;
+}
+
+
+/* 
+============================================
+----------------  INDEX  -------------------
+============================================
+*/
+
+
+
+
+
+
+/* 
+============================================
+----------------  CONTACTO  ----------------
+============================================
+*/
+
+.seccion-info-contacto,
+.seccion-formulario,
+.seccion-ubicacion {
+    background-color: var(--color-fondo);
+}
+
+.seccion-formulario {
+   font-family: var(--fuente-texto);
+   color: var(--color-parrafos);
+}
+
+.mail-contacto {
+   font-weight: 350;
+   font-size: 1rem;
+}
+/* 
+============================================
+----------------  NOSOTROS  ----------------
+============================================
+*/
+
+
+
+
+
+/* 
+============================================
+----------------  SERVICIOS  ---------------
+============================================
+*/
+
+
+
+
+
+/* 
+============================================
+----------------  FAQ  ---------------------
+============================================
+*/

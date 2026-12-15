@@ -4,10 +4,40 @@
 
 -------------------- ESTILOS ---------------------
 
-- Colores:
-- Tipografías:
-- Diseño:
-- Referencias:
+    * Bronce oscuro
+        #8A5C1E
+        Subtítulos (h3), enlaces de contenido,
+        estados hover y botones secundarios.
+
+    * Azul marino
+        #142438
+        fondo de Header, footer, navegación.
+        títulos principales (h1) y secundarios (h2).
+        Texto de botones principales.
+
+    * Dorado clásico
+        #B89A60
+        Botones principales, iconos, enlace activo
+        del menú y elementos decorativos.
+
+    * Gris verdoso claro
+        #C3CDC5
+        Fondos de secciones, tarjetas y formularios.
+        Textos de navegación y footer.
+
+    * Gris carbón
+        #333333
+        Párrafos, descripciones y textos generales.
+
+    * Blanco (color auxiliar)
+        #FFFFFF
+        Fondos neutros y textos sobre fondos oscuros.
+
+Tipografías:
+    *Libre Baskerville	Títulos h1, h2, h3
+    *Roboto		Subtítulos, navegación y botones
+    *Open Sans		Párrafos y textos generales
+
 
 -------------------- ENTREGA 01 ------------------
 
@@ -17,10 +47,21 @@
 
 -------------------- ENTREGA 02 ------------------
 
--
--
--
-
+- Bronce oscuro
+#8A5C1E
+Estados hover, detalles y botones secundarios.
+-Azul marino
+#142438
+Header, footer, navegación y títulos principales.
+-Dorado clásico
+#B89A60
+Botones principales, iconos y elementos decorativos.
+-Gris verdoso claro
+#C3CDC5
+Fondos de secciones, tarjetas y formularios.
+-Gris carbón
+#333333
+Párrafos y textos generales.
 -------------------- ENTREGA 03 ------------------
 
 -
