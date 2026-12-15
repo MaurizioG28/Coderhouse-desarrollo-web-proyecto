@@ -47,6 +47,7 @@ Tipografías:
 
 -------------------- ENTREGA 02 ------------------
 -formulario a futro cambiarlo  y faq  agregar  preguntas y respuestas.
+- en index o servicios agregar pequeñas imagenes referentes a cada tipo
 -------------------- ENTREGA 03 ------------------
 
 -
