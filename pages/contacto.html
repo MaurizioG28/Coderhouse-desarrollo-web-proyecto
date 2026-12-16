@@ -1,11 +1,283 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../styles/styles.css">
+        <title>Montenegros & Asociados | Contacto</title>
+    </head>
+    <body>
+
+        <header>
+
+            <a href="../index.html" aria-label="Inicio" title="Inicio">
+                <figure>
+
+                    <img
+                        class="logo"
+                        src="../img/contenido-pagina/logo-abogados.png"
+                        alt="Logo de Montenegros & Asociados"
+                        title="Montenegros & Asociados"
+                    >
+
+                </figure>
+            </a>
+
+            <nav class="nav-bar">
+                <ul>
+                    <li>
+                        <a class="nav-link"  href="../index.html">Inicio</a>
+                    </li>
+                    <li>
+                        <a class="nav-link"  href="./nosotros.html">Nosotros</a>
+                    </li>
+                    <li>
+                        <a class="nav-link"  href="./servicios.html">Servicios</a>
+                    </li>
+                    <li>
+                        <a class="nav-link"  href="./faq.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a class="nav-link" aria-current="page" href="./contacto.html">Contacto</a>
+                    </li>
+                    
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- página de contacto -->
+            <section>
+                <h1 class="titulo-principal">Contactanos</h1>
+
+                <p class="parrafo">
+                    Estamos para escucharte y brindarte el asesoramiento jurídico
+                    que necesitás. Comunicate con nuestro equipo para coordinar
+                    una consulta.
+                </p>
+
+                <figure>
+                    <img
+                        src="../img/contenido-pagina/contacto.jpg"
+                        alt="Interior de las oficinas del estudio jurídico"
+                    >
+                    <figcaption>
+                        Un espacio de atención profesional y personalizada.
+                    </figcaption>
+                </figure>
+            </section>
+
+            <!-- Información de contacto -->
+            <section class="seccion-info-contacto">
+                <h2 class="titulo-secundario">Información de contacto</h2>
+
+                <ul>
+                    <li>
+                        Dirección: Ciudad Autónoma de Buenos Aires, Argentina.
+                    </li>
+
+                    <li>
+                        Teléfono: +54 11 2222-2222
+                    </li>
+
+                    <li>
+                        Correo electrónico:
+                        <a class="mail-contacto" href="mailto:contacto@example.com">
+                            contacto@example.com
+                        </a>
+                    </li>
+
+                    <li>
+                        Horarios de atención: lunes a viernes de 9:00 a 18:00 hs.
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Formulario -->
+            <section class="seccion-formulario">
+                <h2 class="titulo-secundario">Envianos tu consulta</h2>
+
+                <p class="parrafo">
+                    Completá tus datos para comunicarte con nuestro
+                    equipo de profesionales.
+                </p>
+
+                <form method="post">
+
+                    <div>
+                        <label for="nombre">Nombre:</label>
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Ingresá tu nombre"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="apellido">Apellido:</label>
+                        <input
+                            type="text"
+                            id="apellido"
+                            name="apellido"
+                            placeholder="Ingresá tu apellido"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="email">Correo electrónico:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Ingresá tu correo"
+                            required
+                        >
+                    </div>
+
+                    <div>
+                        <label for="telefono">Teléfono:</label>
+                        <input
+                            type="tel"
+                            id="telefono"
+                            name="telefono"
+                            placeholder="Ingresá tu teléfono"
+                        >
+                    </div>
+
+                    <div>
+                        <label for="servicio">Tipo de asesoramiento:</label>
+
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>
+                                Seleccioná una especialidad
+                            </option>
+                            <option value="civil">Derecho Civil</option>
+                            <option value="laboral">Derecho Laboral</option>
+                            <option value="familia">Derecho de Familia</option>
+                            <option value="penal">Derecho Penal</option>
+                            <option value="comercial">Derecho Comercial</option>
+                            <option value="sucesorio">Derecho Sucesorio</option>
+                            <option value="otros">Otras consultas</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="mensaje">Mensaje:</label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Contanos brevemente el motivo de tu consulta"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div>
+                        <input
+                            type="checkbox"
+                            id="privacidad"
+                            name="privacidad"
+                            required
+                        >
+                        <label for="privacidad">
+                            Acepto el tratamiento de mis datos para gestionar
+                            mi consulta.
+                        </label>
+                    </div>
+
+                    <button type="submit">Enviar consulta</button>
+                    <button type="reset">Limpiar formulario</button>
+
+                </form>
+            </section>
+
+            <section class="seccion-ubicacion">
+                <h2 class="titulo-secundario">Dónde encontrarnos</h2>
+
+                <p class="parrafo">
+                    Coordiná una consulta presencial con nuestro equipo
+                    de profesionales.
+                </p>
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Buenos+Aires+Argentina&output=embed"
+                    width="600"
+                    height="450"
+                    title="Mapa de ubicación de referencia en Buenos Aires"
+                    loading="lazy"
+                    allowfullscreen
+                ></iframe>
+            </section>
+
+        </main>
+
+        <footer>
+
+            <p class="parrafo-footer">Desarrollado por Maurizio Giannantonio</p>
+
+            <p class="parrafo-footer">
+                &copy; <span id="year"></span> Todos los derechos reservados
+            </p>
+            <nav class="footer-nav">
+                <ul class="rs">
+
+                    <li>
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                            <img class="RRSS-img"
+                            src="../img/rrss/logo-x.png"
+                            alt="Visitar nuestro perfil de X">
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                            <img
+                                class="RRSS-img"
+                                src="../img/rrss/logo-instagram.png"
+                                alt="Visitar nuestro perfil de Instagram"
+                            >
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                            <img
+                                class="RRSS-img"
+                                src="../img/rrss/logo-facebook.png"
+                                alt="Visitar nuestro perfil de Facebook"
+                            >
+                        </a>
+                    </li>
+
+                    
+                    <li>
+                        <a href="https://www.whatsapp.com/" target="_blank" rel="noopener noreferrer">
+                            <img
+                                class="RRSS-img"
+                                src="../img/rrss/logo-whatsapp.png"
+                                alt="Escribinos por WhatsApp"
+                            >
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+
+        </footer>
+
+        <script>
+            const yearElement = document.getElementById("year");
+
+            if (yearElement) {
+                yearElement.textContent = new Date().getFullYear();
+            }
+        </script>
+        
+    </body>
 </html>
