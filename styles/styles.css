@@ -14,16 +14,18 @@
 
     /*  colores */
 
-    --color-titulos: #142438;
-    --color-botones: #B89A60;
-    --color-subtitulos: #8A5C1E;
-    --color-fondo: #C3CDC5;
-    --color-parrafos: #333333;
+   --color-titulos: #142438;
+   --color-botones: #B89A60;
+   --color-subtitulos: #8A5C1E;
+   --color-fondo: #C3CDC5;
+   --color-parrafos: #333333;
+   --color-fondo-pagina:#f0f8ff;
+   --color-fondo-principal: #142438;
 
-    /* tipográfias */
-    --fuente-titulos: "Libre Baskerville", serif; 
-    --fuente-titulos-secundarios:"Roboto", sans-serif;
-    --fuente-texto: "Open Sans", sans-serif;
+   /* tipográfias */
+   --fuente-titulos: "Libre Baskerville", serif; 
+   --fuente-titulos-secundarios:"Roboto", sans-serif;
+   --fuente-texto: "Open Sans", sans-serif;
 }
 
 /* 
@@ -39,7 +41,7 @@
 }
 
 main{
-   background-color: aliceblue;
+   background-color: var(--color-fondo-pagina);
 }
 
 .titulo-principal {
@@ -82,7 +84,7 @@ a{
 
 
 header{
-   background-color: var(--color-titulos);
+   background-color: var(--color-fondo-principal);
    display: flex;
    flex-direction: row;
    justify-content: space-between;
@@ -95,7 +97,7 @@ header{
    font-family:var(--fuente-titulos-secundarios);
    text-decoration: none;
    list-style: none;
-   color: #C3CDC5;
+   color: var(--color-fondo);
    font-weight: 500;
    font-size: 1.1rem;
    border:5px  solid var(--color-botones);
@@ -123,7 +125,7 @@ header nav ul li {
 }
 
 footer {
-   background-color: #142438;
+   background-color: var(--color-fondo-principal);
 }
 
 .parrafo-footer {
@@ -141,14 +143,14 @@ footer {
 
 .RRSS-img {
     
-    height: 3rem;
-    width: 3rem;
+   height: 3rem;
+   width: 3rem;
 }
 
 .boton-enlace {
    text-decoration:none;
    color:var(--color-parrafos);
-   background-color: #B89A60;
+   background-color:  var(--color-botones);
    padding: 10px;
    border-radius: 10px ;
    display: inline-block;
