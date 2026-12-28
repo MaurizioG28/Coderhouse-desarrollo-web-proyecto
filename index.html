@@ -25,7 +25,7 @@
                 </figure>
             </a>
 
-            <nav>
+            <nav class="nav-bar">
                 <ul>
                     <li >
                         <a class="nav-link" aria-current="page" href="./index.html">Inicio</a>
@@ -48,11 +48,30 @@
         </header>
 
         <main>
-            <section>
+            <section class="hero">
 
-                <figure>
+                <div class="hero-contenido">
+                    <h1 class="titulo-principal hero-titulo">Defendemos tus derechos, protegemos tu futuro.</h1>
+
+                    <p class="parrafo hero-parrafo">
+                        Brindamos asesoramiento jurídico integral y
+                        soluciones legales personalizadas, 
+                        respaldadas por el compromiso, la responsabilidad y
+                        la ética profesional.
+                    </p>
+
+                    <a class="hero-enlace-consulta boton-enlace" href="./pages/contacto.html">
+                        Solicitar Consulta
+                    </a>
+
+
+                </div>
+
+
+                <figure >
                     <!-- Imagen principal -->
                     <img
+                        class="hero-img"
                         src="./img/contenido-pagina/img-inicio.png"
                         alt="Balanza de la justicia y libros jurídicos sobre un escritorio de madera"
                     >
@@ -60,131 +79,137 @@
                         Compromiso, ética y responsabilidad al servicio de tus derechos.
                     </figcaption>
                 </figure>
-                <h1 class="titulo-principal">Defendemos tus derechos, protegemos tu futuro.</h1>
 
-                <p class="parrafo">
-                    Brindamos asesoramiento jurídico integral y
-                    soluciones legales personalizadas, 
-                    respaldadas por el compromiso, la responsabilidad y
-                    la ética profesional.
-                </p>
 
-                <a href="./pages/contacto.html">
-                    Solicitar Consulta
+
+            </section>
+
+            <section class="quienes-somos">
+                <div class="quienes-somos-contenido">
+                    <h2 class="titulo-secundario">Quiénes somos</h2>
+
+                    <p class="parrafo">
+                        En Montenegros & Asociados somos un estudio jurídico dedicado a brindar asesoramiento y representación legal a particulares, profesionales y empresas.
+
+                        Nuestro equipo trabaja con compromiso, responsabilidad y vocación de servicio, ofreciendo soluciones jurídicas adaptadas a las necesidades de cada cliente.
+
+                        Creemos en la importancia de construir relaciones basadas en la confianza, la transparencia y el respeto, acompañando a nuestros clientes en cada etapa del proceso legal.
+
+                    </p>
+
+                    <a class="boton-enlace" href="./pages/nosotros.html">Conocé nuestro estudio</a>
+
+                    <figure>
+                        <img
+                            class="quienes-somos-img"
+                            src="./img/contenido-pagina/quienes-somos.jpg"
+                            alt="Columnas de arquitectura clásica de un edificio institucional"
+                        >
+                    </figure>
+                </div>
+
+            </section>
+
+            <!-- Nuestros servicios -->
+            <section class="servicios">
+                <div class="servicios-contenido">   
+                    <h2 class="titulo-secundario">Nuestros servicios</h2>
+
+                </div>
+
+
+        
+                <!-- Lista de especialidades jurídicas -->
+                <ul class="servicios-lista">
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-civil.jpg" alt="">
+                        <h3>Derecho Civil</h3>
+                    </li>
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-laboral.jpg" alt="">
+                        <h3>Derecho laboral</h3>
+                    </li>
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-familia.jpg" alt="">
+                        <h3>Derecho de familia</h3>
+                    </li>
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-penal.jpg" alt="">
+                        <h3>Derecho penal</h3>
+                    </li>
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-comercial.jpg" alt="">
+                        <h3>Derecho comercial</h3>
+                    </li>
+
+                    <li class="servicio-item">
+                        <img class="icono-servicios-index" src="./img/contenido-pagina/derecho-sucesorio.jpg" alt="">
+                        <h3>Derecho sucesorio</h3>
+                    </li>
+
+                </ul>
+
+                <a class="boton-enlace" href="./pages/servicios.html">
+                    Conocé nuestros servicios
                 </a>
 
             </section>
 
-            <section>
-                <h2 class="titulo-secundario">Quiénes somos</h2>
+            <section class="valores">
 
-                <p class="parrafo">
-                    En Montenegros & Asociados somos un estudio jurídico dedicado a brindar asesoramiento y representación legal a particulares, profesionales y empresas.
-
-                    Nuestro equipo trabaja con compromiso, responsabilidad y vocación de servicio, ofreciendo soluciones jurídicas adaptadas a las necesidades de cada cliente.
-
-                    Creemos en la importancia de construir relaciones basadas en la confianza, la transparencia y el respeto, acompañando a nuestros clientes en cada etapa del proceso legal.
-
-                </p>
-
-                <a href="./pages/nosotros.html">Conocé nuestro estudio</a>
-
-            </section>
-
-            <section>
-                <h2 class="titulo-secundario">Nuestros servicios</h2>
-
-                <ul>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo" >Derecho Civil</h3>
-                            <p class="parrafo">Asesoramiento y representación en contratos, obligaciones, daños y perjuicios, y conflictos entre particulares.</p>
-                        </article>
-                    </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo" >Derecho Laboral</h3>
-                            <p class="parrafo">Asistencia jurídica en despidos, indemnizaciones, accidentes de trabajo y conflictos laborales.</p>
-                        </article>
-                    </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Derecho de Familia</h3>
-                            <p class="parrafo">Asesoramiento en divorcios, acuerdos familiares, alimentos y responsabilidad parental.</p>
-                        </article>
-                    </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Derecho Penal</h3>
-                            <p class="parrafo">Defensa y representación jurídica durante las distintas etapas de un proceso penal.</p>
-                        </article>
-                    </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Derecho Comercial</h3>
-                            <p class="parrafo">Asesoramiento legal a empresas y comerciantes en contratos, sociedades y conflictos comerciales.</p>
-                        </article>
-                    </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Derecho Sucesorio</h3>
-                            <p class="parrafo">Asistencia jurídica en herencias, testamentos, declaratorias de herederos y procesos sucesorios.</p>
-                        </article>
-                    </li>
-                </ul>
-                
-            </section>
-            <section>
-                 <!--nuestros valores  -->
                 <h2 class="titulo-secundario">¿Por qué elegirnos?</h2>
 
-                <ul>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Compromiso profesional</h3>
-                            <p class="parrafo">Trabajamos con dedicación y responsabilidad para proteger los intereses de nuestros clientes.</p>
-                        </article>
+                <ul class="valores-lista">
+                    <li class="valor-item">
+                        <img class="icono-valores-index" src="./img/contenido-pagina/award.svg" alt="">
+                        <span>Compromiso profesional</span>
                     </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Atención personalizada</h3>
-                            <p class="parrafo">Analizamos cada situación de manera individual para ofrecer soluciones adaptadas a tus necesidades.</p>
-                        </article>
+
+                    <li class="valor-item">
+                        <img class="icono-valores-index" src="./img/contenido-pagina/users.svg" alt="">
+                        <span>Atención personalizada</span>
                     </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Confidencialidad</h3>
-                            <p class="parrafo">Garantizamos un tratamiento responsable y reservado de la información de nuestros clientes.</p>
-                        </article>
+
+                    <li class="valor-item">
+                        <img class="icono-valores-index" src="./img/contenido-pagina/shield-check.svg" alt="">
+                        <span>Confidencialidad</span>
                     </li>
-                    <li>
-                        <article>
-                            <h3 class="subtitulo">Transparencia</h3>
-                            <p class="parrafo">Mantenemos una comunicación clara y honesta durante todo el proceso jurídico.</p>
-                        </article>
+
+                    <li class="valor-item">
+                        <img class="icono-valores-index" src="./img/contenido-pagina/handshake.svg" alt="">
+                        <span>Transparencia</span>
                     </li>
                 </ul>
 
             </section>
 
-            <section>
+            <section class="asesoramiento-index">
                 <h2 class="titulo-secundario">¿Necesitás asesoramiento jurídico? </h2>
 
-                <p class="parrafo">
-                  Cada situación merece una solución adecuada. Ponete en contacto con nuestro equipo de profesionales y encontrá el asesoramiento legal que necesitás para tomar decisiones con seguridad y confianza.
-                </p>
-                <p class="parrafo"> contactanos</p>
+                <a class="boton-enlace" href="./pages/contacto.html">
+                    Contactanos
+                </a>
 
             </section>
         </main>
 
-        <footer>
+        <footer class="footer">
 
-            <p class="parrafo-footer">Desarrollado por Maurizio Giannantonio</p>
+            <div class="footer-informacion">
+                <p class="parrafo-footer">
+                    Desarrollado por Maurizio Giannantonio
+                </p>
 
-            <p class="parrafo-footer">
-                &copy; <span id="year"></span> Todos los derechos reservados
-            </p>
+                <p class="parrafo-footer">
+                    &copy; <span id="year"></span> Todos los derechos reservados
+                </p>
+            </div>
+
             <nav class="footer-nav">
                 <ul class="rs">
                     <li>
