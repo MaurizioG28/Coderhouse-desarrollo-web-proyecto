@@ -14,16 +14,18 @@
 
     /*  colores */
 
-    --color-titulos: #142438;
-    --color-botones: #B89A60;
-    --color-subtitulos: #8A5C1E;
-    --color-fondo: #C3CDC5;
-    --color-parrafos: #333333;
+   --color-titulos: #142438;
+   --color-botones: #B89A60;
+   --color-subtitulos: #8A5C1E;
+   --color-fondo: #C3CDC5;
+   --color-parrafos: #333333;
+   --color-fondo-pagina:#f0f8ff;
+   --color-fondo-principal: #142438;
 
-    /* tipográfias */
-    --fuente-titulos: "Libre Baskerville", serif; 
-    --fuente-titulos-secundarios:"Roboto", sans-serif;
-    --fuente-texto: "Open Sans", sans-serif;
+   /* tipográfias */
+   --fuente-titulos: "Libre Baskerville", serif; 
+   --fuente-titulos-secundarios:"Roboto", sans-serif;
+   --fuente-texto: "Open Sans", sans-serif;
 }
 
 /* 
@@ -39,7 +41,7 @@
 }
 
 main{
-   background-color: aliceblue;
+   background-color: var(--color-fondo-pagina);
 }
 
 .titulo-principal {
@@ -82,7 +84,7 @@ a{
 
 
 header{
-   background-color: var(--color-titulos);
+   background-color: var(--color-fondo-principal);
    display: flex;
    flex-direction: row;
    justify-content: space-between;
@@ -95,7 +97,7 @@ header{
    font-family:var(--fuente-titulos-secundarios);
    text-decoration: none;
    list-style: none;
-   color: #C3CDC5;
+   color: var(--color-fondo);
    font-weight: 500;
    font-size: 1.1rem;
    border:5px  solid var(--color-botones);
@@ -109,8 +111,8 @@ header nav ul li {
 
 
 .logo {
-    width: 20vw;
-    height: auto;
+   width: 20vw;
+   height: auto;
 }
 
 
@@ -123,7 +125,7 @@ header nav ul li {
 }
 
 footer {
-   background-color: #142438;
+   background-color: var(--color-fondo-principal);
 }
 
 .parrafo-footer {
@@ -141,14 +143,14 @@ footer {
 
 .RRSS-img {
     
-    height: 3rem;
-    width: 3rem;
+   height: 3rem;
+   width: 3rem;
 }
 
 .boton-enlace {
    text-decoration:none;
    color:var(--color-parrafos);
-   background-color: #B89A60;
+   background-color:  var(--color-botones);
    padding: 10px;
    border-radius: 10px ;
    display: inline-block;
@@ -189,7 +191,7 @@ footer {
 }
 
 
-
+/*QUIENES SOMOS - INDEX */
 .quienes-somos {
    display: flex;                  
    flex-direction: row;            
@@ -209,8 +211,8 @@ footer {
 }
 
 .quienes-somos-figure {
-    flex-basis: 42%;                
-    min-width: 0;                   
+   flex-basis: 42%;                
+   min-width: 0;                   
 }
 
 .quienes-somos-img {
@@ -218,6 +220,158 @@ footer {
    height: auto;                  
    display: block;
    border-radius: 15px;
+}
+/*SERVICIOS-INDEX*/
+
+.servicios {
+
+   display: flex;
+   flex-direction: column;
+   justify-items:center;
+   align-items: center;
+   gap: 20px;
+   margin-top: 20px;
+   padding: 40px 30px;
+
+}
+
+.servicios-contenido{
+   display: flex;
+   flex-direction: column;
+   
+}
+
+.servicios-lista {
+   list-style: none;
+   display: flex;
+   flex-direction:row;
+   justify-content: space-evenly;
+   justify-items: center;
+   flex-wrap: wrap;
+   width: 100%;
+   gap: 20px ;
+}
+
+.servicio-item {
+   display: flex;          
+   flex-direction: column; 
+   align-items: center;    
+   justify-content: center; 
+   gap: 15px;              
+   padding: 20px;         
+   text-align: center;
+   font-family: var(--fuente-titulos);
+   font-size: 1rem;
+   font-weight: 500;
+   color: var(--color-titulos);
+   }
+
+.icono-servicios-index {
+   width: 80px;
+   height: 80px;
+}
+/* 
+   ¿POR QUÉ ELEGIRNOS? - INDEX 
+   
+*/
+
+.valores {
+   display: flex;
+   flex-direction: column;       
+   align-items: center;          
+   gap: 30px;                    
+   padding: 40px 30px;           
+   margin-bottom: 30px;          
+   background-color: var(--color-fondo);
+}
+
+.valores-lista {
+   list-style: none;             
+   display: flex;
+   flex-direction: row;          
+   justify-content: space-evenly; 
+   align-items: center;          
+   flex-wrap: wrap;              
+   width: 100%;                  
+   gap: 20px;                    
+}
+
+.valor-item {
+   display: flex;
+   flex-direction: column;      
+   justify-content: center;
+   align-items: center;
+   gap: 15px;                    
+   padding: 20px;               
+   text-align: center;
+   font-family: var(--fuente-titulos);
+   font-size: 1rem;
+   font-weight: 500;
+   color: var(--color-titulos);
+}
+
+.icono-valores-index {
+   width: 64px;                 
+   height: 64px;                
+   object-fit: contain;        
+}
+
+
+/* ASESORAMIENTO JURÍDICO - INDEX */
+
+.asesoramiento-index {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;   
+   text-align: center;    
+   gap: 20px;            
+   padding: 40px 30px;   
+}
+
+
+/* ==================================================
+   FOOTER - ESTILOS GENERALES
+   ================================================== */
+
+.footer {
+    display: flex;
+    flex-direction: row;           
+    justify-content: space-between; 
+    align-items: center;            
+    flex-wrap: wrap;                
+    gap: 20px;
+    padding: 30px;
+    background-color: var(--color-titulos);
+}
+
+.footer-informacion {
+    display: flex;
+    flex-direction: column;         
+    gap: 10px;
+}
+
+.parrafo-footer {
+    font-family: var(--fuente-texto);
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--color-fondo);
+}
+
+.rs {
+    list-style: none;               
+    display: flex;
+    flex-direction: row;           
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.RRSS-img {
+    width: 2rem;                  
+    height: 2rem;                  
+    object-fit: contain;            
+    display: block;
 }
 
 /* 
@@ -257,8 +411,86 @@ footer {
 ============================================
 */
 
+.hero-servicios {
+   display: flex;
+   flex-direction: row;
+   justify-content:center;
+   align-items: center;
+   gap: 40px;
+   padding: 30px;
+   
+
+}
+
+.hero-servicios-figure {
+   width: 45%;
+}
 
 
+.hero-servicios-img{
+   max-width: 100%;
+   height: auto;
+   display: block;
+   border-radius: 15px;
+}
+.pie-imagen-servicios {
+   font-family: var(--fuente-texto);
+   color: var(--color-parrafos);
+   font-size: 0.875rem;
+   font-weight: 400;
+   text-align: center;
+   line-height: 1.5;
+   margin-top: 10px; 
+}
+
+.hero-servicios-contenido{
+
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: flex-start;
+   flex: 1;
+   gap: 20px;
+   width: 55%;
+}
+
+
+.especialidades {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 30px;
+   padding:40px 30px ;
+   text-align: center;
+   background-color: var(--color-fondo);
+}
+
+.especialidades-lista{
+   display: flex;
+   justify-content: center;
+   align-items: stretch;
+   flex-wrap: wrap;
+   width: 100%;
+   gap: 30px;
+}
+
+.especialidad-item{
+   background-color: var(--color-fondo-pagina);
+   list-style: none;
+   border-radius: 15px;
+   width: 30%;
+
+}
+.especialidad-tarjeta{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   width: 100%; 
+   padding: 25px;
+   text-align: center;
+   gap: 15px;
+   
+}
 
 
 /* 
