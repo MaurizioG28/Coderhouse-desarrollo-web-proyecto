@@ -111,8 +111,8 @@ header nav ul li {
 
 
 .logo {
-    width: 20vw;
-    height: auto;
+   width: 20vw;
+   height: auto;
 }
 
 
@@ -211,8 +211,8 @@ footer {
 }
 
 .quienes-somos-figure {
-    flex-basis: 42%;                
-    min-width: 0;                   
+   flex-basis: 42%;                
+   min-width: 0;                   
 }
 
 .quienes-somos-img {
@@ -411,8 +411,86 @@ footer {
 ============================================
 */
 
+.hero-servicios {
+   display: flex;
+   flex-direction: row;
+   justify-content:center;
+   align-items: center;
+   gap: 40px;
+   padding: 30px;
+   
+
+}
+
+.hero-servicios-figure {
+   width: 45%;
+}
 
 
+.hero-servicios-img{
+   max-width: 100%;
+   height: auto;
+   display: block;
+   border-radius: 15px;
+}
+.pie-imagen-servicios {
+   font-family: var(--fuente-texto);
+   color: var(--color-parrafos);
+   font-size: 0.875rem;
+   font-weight: 400;
+   text-align: center;
+   line-height: 1.5;
+   margin-top: 10px; 
+}
+
+.hero-servicios-contenido{
+
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: flex-start;
+   flex: 1;
+   gap: 20px;
+   width: 55%;
+}
+
+
+.especialidades {
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   gap: 30px;
+   padding:40px 30px ;
+   text-align: center;
+   background-color: var(--color-fondo);
+}
+
+.especialidades-lista{
+   display: flex;
+   justify-content: center;
+   align-items: stretch;
+   flex-wrap: wrap;
+   width: 100%;
+   gap: 30px;
+}
+
+.especialidad-item{
+   background-color: var(--color-fondo-pagina);
+   list-style: none;
+   border-radius: 15px;
+   width: 30%;
+
+}
+.especialidad-tarjeta{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   width: 100%; 
+   padding: 25px;
+   text-align: center;
+   gap: 15px;
+   
+}
 
 
 /* 
